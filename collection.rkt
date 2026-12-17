@@ -1,4 +1,4 @@
-; 323CA Dumitrascu Filip-Teodor
+; Dumitrascu Filip-Teodor
 #lang racket
 
 (provide (all-defined-out))
